@@ -1,0 +1,1350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skyport Logistics - Professional Logistics & Courier Services</title>
+    <style>
+        :root {
+            --primary: #1a365d;
+            --secondary: #2d3748;
+            --accent: #2b6cb0;
+            --light: #f7fafc;
+            --white: #ffffff;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: #2d3748;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+                /* About Section */
+                .about {
+            padding: 100px 0;
+            background: var(--white);
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+        }
+        
+        .about-subtitle {
+            font-size: 1.3rem;
+            color: var(--accent);
+            margin-bottom: 2rem;
+            font-weight: 600;
+        }
+        
+        .about-description {
+            margin-bottom: 3rem;
+        }
+        
+        .about-description p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+        
+        .mission-vision {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .mission-card, .vision-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .mission-icon, .vision-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .mission-card h3, .vision-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        .values h3 {
+            color: var(--primary);
+            margin-bottom: 2rem;
+            text-align: center;
+            font-size: 1.8rem;
+        }
+        
+        .values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.value-item {
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    background: var(--light);
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.value-item:hover {
+    transform: translateY(-5px);
+}
+
+.value-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.value-item h4 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.value-item p {
+    line-height: 1.6;
+    color: var(--secondary);
+}
+        
+        .about-stats {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+        
+        .stat-card {
+            background: var(--primary);
+            color: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        .team-section {
+            text-align: center;
+            padding-top: 4rem;
+            border-top: 1px solid #e2e8f0;
+        }
+        
+        .team-section h3 {
+            color: var(--primary);
+            margin-bottom: 3rem;
+            font-size: 2rem;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .feature-item {
+            padding: 2rem;
+            background: var(--light);
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-item h4 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        /* Mobile Responsive */
+        @media (max-width: 968px) {
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .mission-vision {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-stats {
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+            
+            .stat-card {
+                flex: 1;
+                min-width: 150px;
+            }
+        }
+        /* Professional Header */
+             /* Enhanced Professional Navbar */
+             header {
+            background: rgba(26, 54, 93, 0.98);
+            backdrop-filter: blur(20px);
+            padding: 1.2rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+                /* Tracking Section */
+                .tracking {
+            padding: 100px 0;
+            background: var(--light);
+        }
+        
+        .tracking-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .tracking-input-card {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+        }
+        
+        .tracking-form {
+            text-align: center;
+        }
+        
+        .tracking-input {
+            width: 100%;
+            max-width: 400px;
+            padding: 15px;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .tracking-input:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+        
+        .track-btn {
+            padding: 15px 40px;
+            font-size: 1.1rem;
+        }
+        
+        .tracking-results {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            min-height: 300px;
+        }
+        
+        .results-placeholder {
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .placeholder-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            opacity: 0.5;
+        }
+        
+        .live-results {
+            display: block;
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        .shipment-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .status-badge {
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        
+        .status-badge.delivered {
+            background: #c6f6d5;
+            color: #22543d;
+        }
+        
+        .status-badge.transit {
+            background: #bee3f8;
+            color: #1a365d;
+        }
+        
+        .progress-tracker {
+            margin-bottom: 2rem;
+        }
+        
+        .progress-step {
+            display: flex;
+            align-items: center;
+            padding: 1rem 0;
+            position: relative;
+        }
+        
+        .progress-step::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: #e2e8f0;
+            z-index: 1;
+        }
+        
+        .progress-step:first-child::before {
+            top: 50%;
+        }
+        
+        .progress-step:last-child::before {
+            bottom: 50%;
+        }
+        
+        .step-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1rem;
+            z-index: 2;
+            font-weight: bold;
+        }
+        
+        .progress-step.completed .step-icon {
+            background: var(--accent);
+            color: white;
+        }
+        
+        .progress-step.active .step-icon {
+            background: var(--accent);
+            color: white;
+            animation: pulse 2s infinite;
+        }
+        
+        .step-label {
+            font-weight: 600;
+            flex: 1;
+        }
+        
+        .step-time {
+            color: #718096;
+            font-size: 0.9rem;
+        }
+        
+        .shipment-details {
+            background: #f7fafc;
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+        
+        .detail-item {
+            margin-bottom: 0.5rem;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            color: var(--white);
+            font-size: 1.85rem;
+            font-weight: 700;
+            
+        }
+        
+        .logo-icon {
+            font-size: 1.8rem;
+            background: rgba(43, 108, 176, 0.2);
+            padding: 0.5rem;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .main-nav {
+            display: flex;
+            gap: 2.5rem;
+            align-items: center;
+        }
+        
+        .nav-link {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            padding: 0.5rem 0;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: #90cdf4;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #90cdf4;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .nav-actions {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+        
+        .nav-btn {
+            padding: 0.7rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .nav-btn.primary {
+            background: var(--accent);
+            color: var(--white);
+        }
+        
+        .nav-btn.primary:hover {
+            background: #2c5282;
+            transform: translateY(-2px);
+        }
+        
+        .nav-btn.secondary {
+            background: transparent;
+            color: var(--white);
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+        
+        .nav-btn.secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.5);
+        }
+        
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+            gap: 4px;
+        }
+        
+        .mobile-menu span {
+            width: 25px;
+            height: 2px;
+            background: var(--white);
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+        
+        /* Mobile Responsive */
+        @media (max-width: 968px) {
+            .main-nav {
+                display: none;
+            }
+            
+            .nav-actions {
+                display: none;
+            }
+            
+            .mobile-menu {
+                display: flex;
+            }
+        }
+        
+        /* Professional Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, #2d3748 100%);
+            color: var(--white);
+            padding: 160px 0 100px;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 15px 35px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+        
+        .btn-primary {
+            background: var(--accent);
+            color: var(--white);
+            border: none;
+        }
+        
+        .btn-primary:hover {
+            background: #2c5282;
+            transform: translateY(-2px);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--primary);
+        }
+        
+        /* Services Section */
+        .services {
+            padding: 100px 0;
+            background: var(--light);
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--primary);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+        
+        .service-card {
+            background: var(--white);
+            padding: 3rem 2rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            color: var(--accent);
+        }
+        
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+        
+        /* Stats Section */
+        .stats {
+            background: var(--primary);
+            color: var(--white);
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+        
+        .stat-item h3 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            color: #90cdf4;
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background: var(--accent);
+            color: var(--white);
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+                /* Contact Section */
+                .contact {
+            padding: 100px 0;
+            background: var(--white);
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            margin-bottom: 3rem;
+            color: var(--secondary);
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+            padding: 2rem;
+            background: var(--light);
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        
+        .contact-item:hover {
+            transform: translateX(10px);
+        }
+        
+        .contact-icon {
+            font-size: 2rem;
+            color: var(--accent);
+        }
+        
+        .contact-item h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        
+        .contact-form {
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 10px;
+        }
+        
+        .contact-form h3 {
+            color: var(--primary);
+            margin-bottom: 2rem;
+            font-size: 1.5rem;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+            font-weight: 600;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e2e8f0;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+        
+        .contact-form .btn {
+            width: 100%;
+            padding: 15px;
+            font-size: 1.1rem;
+        }
+        
+        /* Mobile Responsive for Contact */
+        @media (max-width: 968px) {
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-form {
+                padding: 2rem;
+            }
+        }
+        /* Footer */
+        footer {
+            background: var(--secondary);
+            color: var(--white);
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #4a5568;
+        }
+        @media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+        line-height: 1.2;
+    }
+    
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .progress-step {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .progress-step::before {
+        display: none;
+    }
+}
+    </style>
+</head>
+<body>
+      <!-- Enhanced Professional Navbar -->
+      <header>
+        <div class="container header-content">
+            <div class="logo">
+                <span class="logo-text">Skyport Logistics</span>
+            </div>
+            
+            <nav class="main-nav">
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#about" class="nav-link">Solutions</a>
+                <a href="#tracking" class="nav-link">Tracking</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#tracking" class="nav-btn secondary">Track Shipment</a>
+                <a href="#contact" class="nav-btn primary">Get Quote</a>
+            </div>
+            
+            <!-- Mobile menu button -->
+            <button class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Global Logistics,<br>Local Excellence</h1>
+            <p>Professional courier and logistics solutions for businesses and individuals worldwide. Fast, reliable, and tailored to your needs.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary">Get Started Today</a>
+                <a href="#contact" class="btn btn-secondary">Business Solutions</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🚚</div>
+                    <h3>Express Delivery</h3>
+                    <p>Same-day and next-day delivery services for time-sensitive shipments across the globe.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📦</div>
+                    <h3>Freight Services</h3>
+                    <p>Comprehensive freight solutions for businesses of all sizes with competitive pricing.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🌎</div>
+                    <h3>International Shipping</h3>
+                    <p>Seamless cross-border logistics with customs clearance and real-time tracking.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2 class="section-title">About Skyport</h2>
+                        <p class="about-subtitle">Delivering Excellence in Logistics Since 2018</p>
+                        
+                        <div class="about-description">
+                            <p>SKyport Logistics was founded with a simple mission: to make logistics seamless, reliable, and accessible for businesses and individuals alike. What started as a local courier service has grown into a comprehensive logistics partner serving clients across the globe.</p>
+                            
+                            <p>We understand that in today's fast-paced world, efficient delivery isn't just a service—it's a crucial component of your business success and personal convenience.</p>
+                        </div>
+                        
+                        <div class="mission-vision">
+                            <div class="mission-card">
+                                <div class="mission-icon">🎯</div>
+                                <h3>Our Mission</h3>
+                                <p>To provide reliable, innovative, and sustainable logistics solutions that connect businesses and communities worldwide.</p>
+                            </div>
+                            
+                            <div class="vision-card">
+                                <div class="vision-icon">🔭</div>
+                                <h3>Our Vision</h3>
+                                <p>To be the most trusted logistics partner globally, known for exceptional service and cutting-edge technology.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="values">
+                            <h3>Our Values</h3>
+                            <div class="values-grid">
+                                <div class="value-item">
+                                    <div class="value-icon">⚡</div>
+                                    <h4>Reliability</h4>
+                                    <p>Consistent, on-time delivery you can count on for your most important shipments.</p>
+                                </div>
+                                
+                                <div class="value-item">
+                                    <div class="value-icon">💡</div>
+                                    <h4>Innovation</h4>
+                                    <p>Leveraging technology to create smarter, more efficient logistics solutions.</p>
+                                </div>
+                                
+                                <div class="value-item">
+                                    <div class="value-icon">🤝</div>
+                                    <h4>Partnership</h4>
+                                    <p>Working closely with our clients to understand and exceed their unique needs.</p>
+                                </div>
+                                
+                                <div class="value-item">
+                                    <div class="value-icon">🌱</div>
+                                    <h4>Sustainability</h4>
+                                    <p>Committed to eco-friendly practices and reducing our environmental footprint.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">6+</div>
+                            <div class="stat-label">Years of Excellence</div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-number">50K+</div>
+                            <div class="stat-label">Successful Deliveries</div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-number">150+</div>
+                            <div class="stat-label">Countries Served</div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">On-Time Delivery Rate</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-section">
+                    <h3>Why Choose Us?</h3>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">🔒</div>
+                            <h4>Secure Handling</h4>
+                            <p>Advanced tracking and secure protocols for your valuable shipments.</p>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <div class="feature-icon">🌍</div>
+                            <h4>Global Network</h4>
+                            <p>Extensive international partnerships for seamless cross-border shipping.</p>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <div class="feature-icon">📱</div>
+                            <h4>Digital First</h4>
+                            <p>User-friendly platform with real-time updates and 24/7 support.</p>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <div class="feature-icon">🎯</div>
+                            <h4>Custom Solutions</h4>
+                            <p>Tailored logistics strategies for businesses of all sizes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    <!-- Tracking Section -->
+    <section class="tracking" id="tracking">
+        <div class="container">
+            <h2 class="section-title">Track Your Shipment</h2>
+            <p class="section-subtitle">Enter your tracking number to get real-time updates on your package</p>
+            
+            <div class="tracking-container">
+                <div class="tracking-input-card">
+                    <div class="tracking-form">
+                        <div class="form-group">
+                            <label for="tracking-number">Tracking Number</label>
+                            <input type="text" id="tracking-number" placeholder="Enter tracking number (e.g. SM12345678)" class="tracking-input">
+                        </div>
+                        <button class="btn btn-primary track-btn">Track Package</button>
+                    </div>
+                </div>
+                
+                <div class="tracking-results">
+                    <div class="results-placeholder">
+                        <div class="placeholder-icon">📦</div>
+                        <h3>Enter your tracking number above</h3>
+                        <p>We'll show you the current status, location, and estimated delivery time of your shipment.</p>
+                    </div>
+                    
+                    <div class="live-results hidden">
+                        <div class="shipment-header">
+                            <h3>Shipment #<span class="tracking-id">SM12345678</span></h3>
+                            <div class="status-badge delivered">In Transit</div>
+                        </div>
+                        
+                        <div class="progress-tracker">
+                            <div class="progress-step completed">
+                                <div class="step-icon">✓</div>
+                                <div class="step-label">Order Received</div>
+                                <div class="step-time">Nov 28, 9:30 AM</div>
+                            </div>
+                            <div class="progress-step completed">
+                                <div class="step-icon">✓</div>
+                                <div class="step-label">Picked Up</div>
+                                <div class="step-time">Nov 28, 2:15 PM</div>
+                            </div>
+                            <div class="progress-step active">
+                                <div class="step-icon">🚚</div>
+                                <div class="step-label">In Transit</div>
+                                <div class="step-time">Expected: Nov 29, 3:00 PM</div>
+                            </div>
+                            <div class="progress-step">
+                                <div class="step-icon">⋅</div>
+                                <div class="step-label">Out for Delivery</div>
+                                <div class="step-time">Pending</div>
+                            </div>
+                            <div class="progress-step">
+                                <div class="step-icon">⋅</div>
+                                <div class="step-label">Delivered</div>
+                                <div class="step-time">Pending</div>
+                            </div>
+                        </div>
+                        
+                        <div class="shipment-details">
+                            <div class="detail-item">
+                                <strong>Origin:</strong> Manila, Philippines
+                            </div>
+                            <div class="detail-item">
+                                <strong>Destination:</strong> Cebu, Philippines
+                            </div>
+                            <div class="detail-item">
+                                <strong>Estimated Delivery:</strong> Nov 29, 2024 by 3:00 PM
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>50K+</h3>
+                    <p>Packages Delivered</p>
+                </div>
+                <div class="stat-item">
+                    <h3>98%</h3>
+                    <p>On-Time Delivery Rate</p>
+                </div>
+                <div class="stat-item">
+                    <h3>24/7</h3>
+                    <p>Customer Support</p>
+                </div>
+                <div class="stat-item">
+                    <h3>150+</h3>
+                    <p>Countries Served</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Simplify Your Logistics?</h2>
+            <p>Get started with our professional shipping solutions today.</p>
+            <a href="#contact" class="btn btn-primary" style="background: var(--white); color: var(--accent); margin-top: 2rem;">Get Free Quote</a>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Ready to streamline your logistics? Contact us for a free consultation.</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h3>Email Us</h3>
+                            <p>info@Skyport.com</p>
+                            <p>support@Skyport.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h3>Call Us</h3>
+                            <p>+92 319 3319046</p>
+                            <p>Mon-Fri: 8AM-6PM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">🏢</div>
+                        <div>
+                            <h3>Visit Us</h3>
+                            <p>123 Logistics Center</p>
+                            <p>Karachi, Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Company</label>
+                            <input type="text" id="company">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <select id="service">
+                                <option value="">Select a service</option>
+                                <option value="express">Express Delivery</option>
+                                <option value="freight">Freight Services</option>
+                                <option value="international">International Shipping</option>
+                                <option value="custom">Custom Solution</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3>Skyport Logistics</h3>
+                    <p>Professional logistics and courier services for the modern world.</p>
+                </div>
+                <div>
+                    <h3>Contact</h3>
+                    <p>Email: info@Skyport.com<br>Phone: +92 333 3374576</p>
+                </div>
+                <div>
+                    <h3>Services</h3>
+                    <p>Express Delivery<br>Freight Services<br>International Shipping</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SkyPort. Made by Abdul Samad Nauman <br>
+                    All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script type="text/javascript">
+        var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+        (function(){
+        var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+        s1.async=true;
+        s1.src='https://embed.tawk.to/6903e1ed853a2e1943c0103d/1j8ril27p';
+        s1.charset='UTF-8';
+        s1.setAttribute('crossorigin','*');
+        s0.parentNode.insertBefore(s1,s0);
+        })();
+            // Tracking Page Functionality
+    document.querySelector('.track-btn').addEventListener('click', function() {
+        const trackingInput = document.querySelector('#tracking-number');
+        const resultsPlaceholder = document.querySelector('.results-placeholder');
+        const liveResults = document.querySelector('.live-results');
+        
+        if (trackingInput.value.trim() === '') {
+            alert('Please enter a tracking number');
+            return;
+        }
+        
+        // Show loading state
+        this.textContent = 'Tracking...';
+        this.disabled = true;
+        
+        // Simulate API call delay
+        setTimeout(() => {
+            // Show results
+            resultsPlaceholder.classList.add('hidden');
+            liveResults.classList.remove('hidden');
+            
+            // Update tracking ID in results
+            document.querySelector('.tracking-id').textContent = trackingInput.value;
+            
+            // Reset button
+            this.textContent = 'Track Package';
+            this.disabled = false;
+        }, 1500);
+    });
+    
+    // Allow Enter key to trigger tracking
+    document.querySelector('#tracking-number').addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') {
+            document.querySelector('.track-btn').click();
+        }
+    });
+        </script>
+<script>
+    // Smooth scroll for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+</script>
+<script>
+    // Smooth Scroll Navigation Fix
+    document.addEventListener('DOMContentLoaded', function() {
+        // Fix navigation links
+        const navLinks = document.querySelectorAll('a[href^="#"]');
+        
+        navLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    // Calculate position accounting for fixed header
+                    const headerHeight = document.querySelector('header').offsetHeight;
+                    const targetPosition = targetElement.offsetTop - headerHeight - 20;
+                    
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Update URL without page jump
+                    history.pushState(null, null, targetId);
+                }
+            });
+        });
+        
+        // Make "Get Started Today" and "Business Solutions" buttons work
+        const heroButtons = document.querySelectorAll('.hero .btn');
+        heroButtons.forEach(button => {
+            if (button.getAttribute('href') === '#contact') {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const contactSection = document.querySelector('#contact');
+                    if (contactSection) {
+                        const headerHeight = document.querySelector('header').offsetHeight;
+                        const targetPosition = contactSection.offsetTop - headerHeight - 20;
+                        
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+                        
+                        history.pushState(null, null, '#contact');
+                    }
+                });
+            }
+        });
+        
+        // Make CTA button in stats section work
+        const ctaButton = document.querySelector('.cta-section .btn');
+        if (ctaButton) {
+            ctaButton.addEventListener('click', function(e) {
+                e.preventDefault();
+                const contactSection = document.querySelector('#contact');
+                if (contactSection) {
+                    const headerHeight = document.querySelector('header').offsetHeight;
+                    const targetPosition = contactSection.offsetTop - headerHeight - 20;
+                    
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                    
+                    history.pushState(null, null, '#contact');
+                }
+            });
+        }
+    });
+</script>     
+
+</body>
+</html>
